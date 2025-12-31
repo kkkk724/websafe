@@ -1,0 +1,2 @@
+# websafe
+for schoolbbs
